@@ -1,0 +1,14 @@
+{
+  "name": "solar-system-3d",
+  "version": "2.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "textures": "node scripts/get-textures.js",
+    "postinstall": "node scripts/get-textures.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "^0.170.0"
+  }
+}
